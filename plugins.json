@@ -60,7 +60,7 @@
     "iconUrl": "https://raw.githubusercontent.com/angahjee1994/testrepo/refs/heads/main/Hot51/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/angahjee1994/testrepo",
-    "fileSize": 52979,
+    "fileSize": 98236,
     "status": 3,
     "language": "id",
     "authors": [
@@ -69,7 +69,7 @@
     "tvTypes": [
       "NSFW"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Hot51",
     "description": "Hot51",
     "url": "https://raw.githubusercontent.com/angahjee1994/testrepo/Builds/Hot51.cs3",
