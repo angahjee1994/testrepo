@@ -393,6 +393,11 @@
     "name": "Binge",
     "fileSize": 31430,
     "version": 1,
-    "url": "https://raw.githubusercontent.com/angahjee1994/testrepo/Builds/Binge.cs3"
+    "url": "https://raw.githubusercontent.com/angahjee1994/testrepo/Builds/Binge.cs3",
+    "internalName": "Binge",
+    "authors": [],
+    "tvTypes": [],
+    "description": "",
+    "apiVersion": 1
   }
 ]
