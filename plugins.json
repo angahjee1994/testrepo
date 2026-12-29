@@ -399,5 +399,26 @@
     "tvTypes": [],
     "description": "",
     "apiVersion": 1
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?sz=180&domain=https://www.netflix.com",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/angahjee1994/testrepo",
+    "fileSize": 26006,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "testrepo"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 1,
+    "internalName": "Netflix",
+    "description": "Netflix via NetMirror",
+    "url": "https://raw.githubusercontent.com/angahjee1994/testrepo/Builds/Netflix.cs3",
+    "name": "Netflix"
   }
 ]
