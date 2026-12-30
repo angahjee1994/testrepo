@@ -420,27 +420,5 @@
     "description": "Netflix via NetMirror",
     "url": "https://raw.githubusercontent.com/angahjee1994/testrepo/Builds/Netflix.cs3",
     "name": "Netflix"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=180&domain=https://moviebox.ac",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/angahjee1994/testrepo",
-    "fileSize": 79789,
-    "status": 1,
-    "language": "ms",
-    "authors": [
-      "hexated"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AsianDrama"
-    ],
-    "version": 1,
-    "internalName": "MovieboxTest",
-    "description": "Moviebox Test - moviebox.ac",
-    "url": "https://raw.githubusercontent.com/angahjee1994/testrepo/Builds/MovieboxTest.cs3",
-    "name": "MovieboxTest"
   }
 ]
