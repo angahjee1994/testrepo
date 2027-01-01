@@ -178,7 +178,7 @@
     "iconUrl": "https://raw.githubusercontent.com/angahjee1994/testrepo/refs/heads/main/Moviebox/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/angahjee1994/testrepo",
-    "fileSize": 84929,
+    "fileSize": 85589,
     "status": 1,
     "language": "en",
     "authors": [
@@ -190,7 +190,7 @@
       "Anime",
       "AsianDrama"
     ],
-    "version": 35,
+    "version": 36,
     "internalName": "Moviebox",
     "url": "https://raw.githubusercontent.com/angahjee1994/testrepo/Builds/Moviebox.cs3",
     "name": "Moviebox"
